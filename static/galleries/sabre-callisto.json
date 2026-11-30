@@ -13,6 +13,18 @@
    "full": "maps/e02-sabre-north-works.jpg",
    "title": "Sabre: the North Works",
    "sub": "14 to 17 December 2208"
+  },
+  {
+   "src": "maps/e04-callisto-theatre-thumb.jpg",
+   "full": "maps/e04-callisto-theatre.jpg",
+   "title": "The Callisto protests",
+   "sub": "11 to 22 February 2215"
+  },
+  {
+   "src": "maps/e04-levy-surcharge-thumb.jpg",
+   "full": "maps/e04-levy-surcharge.jpg",
+   "title": "Levy and surcharge",
+   "sub": "February to June 2215"
   }
  ]
 }
