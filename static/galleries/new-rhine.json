@@ -1,0 +1,18 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/new-rhine-city-thumb.jpg",
+   "full": "maps/new-rhine-city.jpg",
+   "title": "New Rhine",
+   "sub": "City plan, November 2207"
+  },
+  {
+   "src": "maps/e01-new-rhine-strike-thumb.jpg",
+   "full": "maps/e01-new-rhine-strike.jpg",
+   "title": "New Rhine: the old town and station",
+   "sub": "16 November 2207 to 2 January 2208"
+  }
+ ]
+}

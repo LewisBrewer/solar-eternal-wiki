@@ -1095,10 +1095,14 @@ class Site:
         gp = os.path.join(STATIC, 'galleries', '%s.json' % art['slug'])
         if os.path.exists(gp):
             G = json.load(open(gp))
-            items = ''.join('<figure><img src="../assets/%s" alt="%s" loading="lazy"><figcaption><b%s>%s</b>%s</figcaption></figure>' %
-                            (it['src'], html.escape(it['title']), ' class="inv"' if it.get('inv') else '', html.escape(it['title']),
+            # an item with "full" links its thumbnail to the full-size image (the Solar War maps)
+            def pic(it):
+                img = '<img src="../assets/%s" alt="%s" loading="lazy">' % (it['src'], html.escape(it['title']))
+                return '<a href="../assets/%s" target="_blank" rel="noopener">%s</a>' % (it['full'], img) if it.get('full') else img
+            items = ''.join('<figure>%s<figcaption><b%s>%s</b>%s</figcaption></figure>' %
+                            (pic(it), ' class="inv"' if it.get('inv') else '', html.escape(it['title']),
                              ('<small>%s</small>' % html.escape(it['sub'])) if it.get('sub') else '') for it in G['items'])
-            gal = '<section class="gallery" id="gallery"><h2>%s</h2><div class="gal">%s</div></section>' % (html.escape(G['title']).upper(), items)
+            gal = '<section class="gallery%s" id="gallery"><h2>%s</h2><div class="gal">%s</div></section>' % (' maps' if G.get('wide') else '', html.escape(G['title']).upper(), items)
             if G.get('roll'):
                 rl = G['roll']
                 cells = ''.join('<figure><img src="../assets/%s" alt="" loading="lazy"><figcaption><b%s>%s</b>%s</figcaption></figure>' %

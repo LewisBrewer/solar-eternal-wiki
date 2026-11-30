@@ -1,0 +1,18 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/west-rhine-city-thumb.jpg",
+   "full": "maps/west-rhine-city.jpg",
+   "title": "West Rhine",
+   "sub": "City plan, November 2207"
+  },
+  {
+   "src": "maps/e01-west-rhine-yard-thumb.jpg",
+   "full": "maps/e01-west-rhine-yard.jpg",
+   "title": "West Rhine: the yard",
+   "sub": "15 November 2207 to 2 January 2208"
+  }
+ ]
+}

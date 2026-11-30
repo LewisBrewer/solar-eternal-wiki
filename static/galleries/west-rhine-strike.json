@@ -1,0 +1,30 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/e01-europa-theatre-thumb.jpg",
+   "full": "maps/e01-europa-theatre.jpg",
+   "title": "The strike crosses Europa",
+   "sub": "16 to 20 November 2207"
+  },
+  {
+   "src": "maps/e01-west-rhine-yard-thumb.jpg",
+   "full": "maps/e01-west-rhine-yard.jpg",
+   "title": "West Rhine: the yard",
+   "sub": "15 November 2207 to 2 January 2208"
+  },
+  {
+   "src": "maps/e01-da-gama-port-thumb.jpg",
+   "full": "maps/e01-da-gama-port.jpg",
+   "title": "Da Gama: the port",
+   "sub": "16 November 2207"
+  },
+  {
+   "src": "maps/e01-new-rhine-strike-thumb.jpg",
+   "full": "maps/e01-new-rhine-strike.jpg",
+   "title": "New Rhine: the old town and station",
+   "sub": "16 November 2207 to 2 January 2208"
+  }
+ ]
+}

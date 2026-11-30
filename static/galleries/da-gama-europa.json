@@ -1,0 +1,18 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/da-gama-city-thumb.jpg",
+   "full": "maps/da-gama-city.jpg",
+   "title": "Da Gama",
+   "sub": "City plan, November 2207"
+  },
+  {
+   "src": "maps/e01-da-gama-port-thumb.jpg",
+   "full": "maps/e01-da-gama-port.jpg",
+   "title": "Da Gama: the port",
+   "sub": "16 November 2207"
+  }
+ ]
+}

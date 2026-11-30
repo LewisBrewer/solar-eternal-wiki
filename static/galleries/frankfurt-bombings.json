@@ -1,0 +1,42 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/e02-earth-attacks-thumb.jpg",
+   "full": "maps/e02-earth-attacks.jpg",
+   "title": "The six attacks on Earth",
+   "sub": "August to November 2208"
+  },
+  {
+   "src": "maps/e02-frankfurt-thumb.jpg",
+   "full": "maps/e02-frankfurt.jpg",
+   "title": "Frankfurt: the three charges",
+   "sub": "3 August 2208"
+  },
+  {
+   "src": "maps/e02-callisto-manhunt-thumb.jpg",
+   "full": "maps/e02-callisto-manhunt.jpg",
+   "title": "The raid and the nineteen arrests",
+   "sub": "December 2208 to January 2209"
+  },
+  {
+   "src": "maps/e02-sabre-north-works-thumb.jpg",
+   "full": "maps/e02-sabre-north-works.jpg",
+   "title": "Sabre: the North Works",
+   "sub": "14 to 17 December 2208"
+  },
+  {
+   "src": "maps/e02-sabre-hall-8-thumb.jpg",
+   "full": "maps/e02-sabre-hall-8.jpg",
+   "title": "Hall 8",
+   "sub": "0510, 17 December 2208"
+  },
+  {
+   "src": "maps/e02-sabre-hall-8-section-thumb.jpg",
+   "full": "maps/e02-sabre-hall-8-section.jpg",
+   "title": "Hall 8 in section",
+   "sub": "0510, 17 December 2208"
+  }
+ ]
+}

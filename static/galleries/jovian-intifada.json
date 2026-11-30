@@ -1,0 +1,24 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/e01-europa-theatre-thumb.jpg",
+   "full": "maps/e01-europa-theatre.jpg",
+   "title": "The strike crosses Europa",
+   "sub": "16 to 20 November 2207"
+  },
+  {
+   "src": "maps/e02-earth-attacks-thumb.jpg",
+   "full": "maps/e02-earth-attacks.jpg",
+   "title": "The six attacks on Earth",
+   "sub": "August to November 2208"
+  },
+  {
+   "src": "maps/e03-io-theatre-thumb.jpg",
+   "full": "maps/e03-io-theatre.jpg",
+   "title": "The refusal on Io",
+   "sub": "September 2212 to September 2213"
+  }
+ ]
+}

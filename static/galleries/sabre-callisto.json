@@ -1,0 +1,18 @@
+{
+ "title": "Maps",
+ "wide": true,
+ "items": [
+  {
+   "src": "maps/sabre-city-thumb.jpg",
+   "full": "maps/sabre-city.jpg",
+   "title": "Sabre",
+   "sub": "Town plan, December 2208"
+  },
+  {
+   "src": "maps/e02-sabre-north-works-thumb.jpg",
+   "full": "maps/e02-sabre-north-works.jpg",
+   "title": "Sabre: the North Works",
+   "sub": "14 to 17 December 2208"
+  }
+ ]
+}

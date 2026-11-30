@@ -241,6 +241,11 @@ a:hover{text-decoration-color:var(--white)}
 .gallery figcaption b.inv{color:#e2d3fa}
 .gallery figcaption small{display:block;opacity:.7;font-size:11px}
 .gallery.roll .gal{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 14px}
+/* map galleries: wide thumbnails that open the full sheet */
+.gallery.maps .gal{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px 18px}
+.gallery.maps a{display:block}
+.gallery.maps img{border:1px solid rgba(255,255,255,.18)}
+.gallery.maps figcaption{font-size:13px}
 .gallery.roll figure{display:flex;gap:8px;align-items:flex-start}
 .gallery.roll img{width:28px;height:28px;flex:none}
 .gallery.roll figcaption{margin-top:0}
