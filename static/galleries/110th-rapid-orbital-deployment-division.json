@@ -1,0 +1,17 @@
+{
+ "title": "Insignia",
+ "items": [
+  {
+   "src": "insignia/110th-rapid-orbital-deployment-division.png",
+   "title": "Division patch",
+   "sub": "earned at Indata Mog, 2452",
+   "inv": false
+  },
+  {
+   "src": "insignia/110th-rapid-orbital-deployment-division-formation.png",
+   "title": "Formation patch",
+   "sub": "issued at Bounty, 2332",
+   "inv": false
+  }
+ ]
+}

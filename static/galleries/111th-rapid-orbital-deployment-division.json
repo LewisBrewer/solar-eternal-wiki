@@ -1,0 +1,17 @@
+{
+ "title": "Insignia",
+ "items": [
+  {
+   "src": "insignia/111th-rapid-orbital-deployment-division.png",
+   "title": "Division patch",
+   "sub": "earned on Callisto, 2447",
+   "inv": false
+  },
+  {
+   "src": "insignia/111th-rapid-orbital-deployment-division-formation.png",
+   "title": "Formation patch",
+   "sub": "issued at Europa, 2429",
+   "inv": false
+  }
+ ]
+}

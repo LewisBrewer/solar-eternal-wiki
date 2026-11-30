@@ -1,0 +1,17 @@
+{
+ "title": "Insignia",
+ "items": [
+  {
+   "src": "insignia/109th-rapid-orbital-deployment-division.png",
+   "title": "Division patch",
+   "sub": "earned on the Krakre, 2338",
+   "inv": false
+  },
+  {
+   "src": "insignia/109th-rapid-orbital-deployment-division-formation.png",
+   "title": "Formation patch",
+   "sub": "issued at Nomotar, 2332",
+   "inv": false
+  }
+ ]
+}

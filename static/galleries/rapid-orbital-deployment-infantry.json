@@ -30,6 +30,60 @@
    "title": "105th Division",
    "sub": "Nomotar's Own",
    "inv": false
+  },
+  {
+   "src": "insignia/106th-rapid-orbital-deployment-division.png",
+   "title": "106th Division",
+   "sub": "Mog Rats",
+   "inv": false
+  },
+  {
+   "src": "insignia/107th-rapid-orbital-deployment-division.png",
+   "title": "107th Division",
+   "sub": "The Long Dark",
+   "inv": false
+  },
+  {
+   "src": "insignia/108th-rapid-orbital-deployment-division.png",
+   "title": "108th Division",
+   "sub": "Swords of Media",
+   "inv": false
+  },
+  {
+   "src": "insignia/109th-rapid-orbital-deployment-division.png",
+   "title": "109th Division",
+   "sub": "Last Off",
+   "inv": false
+  },
+  {
+   "src": "insignia/110th-rapid-orbital-deployment-division.png",
+   "title": "110th Division",
+   "sub": "Kesh Tavren",
+   "inv": false
+  },
+  {
+   "src": "insignia/111th-rapid-orbital-deployment-division.png",
+   "title": "111th Division",
+   "sub": "The Icebound",
+   "inv": false
+  },
+  {
+   "src": "insignia/112th-rapid-orbital-deployment-division.png",
+   "title": "112th Division",
+   "sub": "The Ashwalkers",
+   "inv": false
+  },
+  {
+   "src": "insignia/113th-rapid-orbital-deployment-division.png",
+   "title": "113th Division",
+   "sub": "The Ringbreakers",
+   "inv": false
+  },
+  {
+   "src": "insignia/114th-rapid-orbital-deployment-division.png",
+   "title": "114th Division",
+   "sub": "The Long Road",
+   "inv": false
   }
  ]
 }
